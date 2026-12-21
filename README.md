@@ -15,4 +15,4 @@ Un skill commence par un en-tête `name` / `description` : la description dit ce
 
 ## Skills
 
-_(à compléter)_
+- [`audit-standardisation-projet`](audit-standardisation-projet/SKILL.md) : audite un projet entier et produit un bilan prouvé, sans faux positifs, avec plan de standardisation.
